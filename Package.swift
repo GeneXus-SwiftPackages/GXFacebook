@@ -11,7 +11,7 @@ let package = Package(
 	],
 	dependencies: [
 		.package(url: "https://github.com/facebook/facebook-ios-sdk", .upToNextMinor(from: "18.0.0")),
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.1.0-beta.24")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.1.0-beta.25")
 	],
 	targets: [
 		.target(name: "GXFacebookWrapper",
@@ -25,8 +25,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXFacebook",
-			url: "https://pkgs.genexus.dev/iOS/beta/GXFacebook-5.1.0-beta.24.xcframework.zip",
-			checksum: "ea92fddae1350a21000a0545da10f44345118b71e1e8fb5e023eb1a1868431fb"
+			url: "https://pkgs.genexus.dev/iOS/beta/GXFacebook-5.1.0-beta.25.xcframework.zip",
+			checksum: "09d11e67c5a55878b9730605cea00711d661e7890a05006f70196bb82aaffaa7"
 		)
 	]
 )
